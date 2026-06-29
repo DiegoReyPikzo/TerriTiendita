@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terry el Mercader</title>
+  <link rel="stylesheet" href="CSSimg/Terribonito.CSS"/>
+</head>
+<body>
+
+  <h1>⚔️ Terry el Mercader ⚔️</h1>
+  <p class="subtitulo">Registro de productos del Reino de Hyrule</p>
+
+  <div class="contenedor">
+
+    <form id="formulario">
+      <h2>Agregar producto</h2>
+
+      <div class="campo">
+        <label for="nombre">Nombre del producto:</label>
+        <input type="text" id="nombre" placeholder="Ej. Espada Kokiri" />
+        <div class="mensaje-error" id="error-nombre"></div>
+      </div>
+
+      <div class="campo">
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" placeholder="Describe el artículo..."></textarea>
+        <div class="mensaje-error" id="error-descripcion"></div>
+      </div>
+
+      <div class="campo">
+        <label>Condición:</label>
+        <div class="opciones-radio">
+          <label><input type="radio" name="condicion" value="Nuevo" /> Nuevo</label>
+          <label><input type="radio" name="condicion" value="Usado" /> Usado</label>
+          <label><input type="radio" name="condicion" value="Mágico" /> Mágico</label>
+        </div>
+        <div class="mensaje-error" id="error-condicion"></div>
+      </div>
+
+      <div class="campo">
+        <label for="categoria">Categoría:</label>
+        <select id="categoria">
+          <option value="">-- Selecciona una categoría --</option>
+          <option value="Armas">Armas</option>
+          <option value="Escudos">Escudos</option>
+          <option value="Pociones">Pociones</option>
+          <option value="Ropa y Armadura">Ropa y Armadura</option>
+          <option value="Objetos mágicos">Objetos mágicos</option>
+        </select>
+        <div class="mensaje-error" id="error-categoria"></div>
+      </div>
+
+      <div class="campo">
+        <label>
+          <input type="checkbox" id="confirmar" />
+          Confirmo que el artículo es 100% real no feik
+        </label>
+        <div class="mensaje-error" id="error-confirmar"></div>
+      </div>
+
+      <button type="submit">Registrar artículo</button>
+    </form>
+
+    <div class="registros">
+      <h2>Inventario de Terry</h2>
+      <p class="sin-registros" id="sin-registros">El inventario está vacío.</p>
+      <table id="tabla" style="display:none;">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Condición</th>
+            <th>Descripción</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-tabla"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="JScito/Terri.JS"></script>
+</body>
+</html>
